@@ -1,4 +1,4 @@
-# only 1920x1080 is supported
+# only 1920x1080 is supported. download in releases
 this is a simple ai fisch macro containing support for nearly every single rod in fisch along with custom support for :
 - halibut harpoon
 - lullaby (auto minigame and auto maintain 4 buffs)
