@@ -1,12 +1,15 @@
 # only 1920x1080 is supported. download in releases
 this is a simple ai fisch macro containing support for nearly every single rod in fisch along with custom support for :
 - halibut harpoon
-- lullaby (auto minigame and auto maintain 4 buffs)
+- lullaby (auto minigame and auto maintain 4 buffs at once)
 - black fairy
 - oppressor
 - bellona's waraxe
 - pinions aria
-- universal (works on basically every single rod in the game)
+- D.R.E.D
+- tranquility
+- stellarwave melody (wip. works not great)
+- universal (works on every almost single rod and on most skins)
 
 webhook support is also included.
 
